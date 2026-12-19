@@ -1,0 +1,20 @@
+[
+ {
+  "code": "05",
+  "name": "秋田県",
+  "file": "05.geojson",
+  "size": 7172015
+ },
+ {
+  "code": "13",
+  "name": "東京都",
+  "file": "13.geojson",
+  "size": 1475135
+ },
+ {
+  "code": "14",
+  "name": "神奈川県",
+  "file": "14.geojson",
+  "size": 3410337
+ }
+]
